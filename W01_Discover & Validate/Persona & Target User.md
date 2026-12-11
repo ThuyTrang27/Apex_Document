@@ -79,4 +79,19 @@ The **Vietnam Craft Villages** project is positioned as a **Digital Cultural Arc
 | Says | Thinks |
 | :--- | :--- |
 | *"Teaching Local Education without standardized textbooks or real videos bores the students. I have to hunt down individual photos and clips online to stitch into my slides."* | *"If there were a standardized craft village archive with ready-made interactive quizzes, lessons would be far more engaging and students would remember local heritage much better."* |
-| **Does
+| **Does** | **Feels** |
+| Searches across provincial websites, downloads and trims YouTube clips manually for PowerPoint slides, and writes multiple-choice quiz questions from scratch. | Overwhelmed by preparing cross-disciplinary materials alone, yet deeply passionate about helping students truly appreciate local culture. |
+
+---
+
+## 3. Persona-to-Feature Alignment Matrix
+
+| Core Pain Point | Affected Personas | App Feature Solution | Priority Phase |
+| :--- | :--- | :--- | :--- |
+| Lack of centralized, reliable info on craft village history & stories | Persona 1 (Young Adults), Persona 3 (Teachers) | **Digital Cultural Library** (History, origins, standardized terminology glossary) | MVP (Phase 1) |
+| Dry content; traditional knowledge is hard to access | Persona 1 (Young Adults), Persona 3 (Teachers) | **Interactive Craft Village Map** & Multimedia Storytelling (Photos, short videos) | MVP (Phase 1) |
+| Lack of engaging learning activities; low youth engagement | Persona 1 (Young Adults), Persona 3 (Teachers) | **Quizzes, Discovery Quests & Cultural Lesson Packs** with Heritage Badges | MVP (Phase 1) *(Classroom packs expanded in Phase 2)* |
+| Crafting techniques and artisan expertise are not preserved | Persona 2 (Artisans), Persona 1 (Young Adults) | **Craft Process Video Archive** & Artisan Portrait Interviews | MVP (Phase 1) |
+| Tech/language barriers & fear of commercialization | Persona 2 (Artisans) | **Assisted Field Collection Workflow (Field CMS)** + Consent & Artisan Attribution Mechanism | MVP (Phase 1) |
+
+---
